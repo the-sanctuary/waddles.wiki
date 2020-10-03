@@ -20,13 +20,13 @@ Below are explanations for what each option is, and why it's necessary.
 
 ## wadl
 
-### lglvl (Log Level)
+### log-level (Log Level)
 This sets the log level of waddles.  There are 3 log levels in total:
 * Info: Basic logging information, not very verbose.
 * Debug: A bit more verbose, prints out actual runtime errors.
 * Trace: Verbose, prints out just about any info you could want.
 
-### prefx (Command Prefix)
+### prefix (Command Prefix)
 This sets the global bot prefix for all the commands (i.e. this is what you prefix your command with when typing it into Discord).
 
 ### token (Discord Bot Token)
